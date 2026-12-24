@@ -1,0 +1,7 @@
+# agenda.grupocapybara.online
+# Los tutoriales de GRUPO CAPYBARA (como-*.html y videos/) se sirven desde acá.
+# Todo lo demás es la Agenda 2.0.0, servida por Cloudflare (misma base CAPYBARASERVICIOS).
+[[redirects]]
+  from = "/*"
+  to = "https://agenda-operador.avilamaurog.workers.dev/:splat"
+  status = 200
