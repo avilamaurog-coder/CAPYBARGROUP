@@ -68,5 +68,10 @@ Scripts usados para la copia, sin datos:
 ## Pendiente
 
 - Quien tenga instalada la APK vieja de «Agenda Wellness» debe instalar la nueva desde
-  `https://agenda.grupocapybara.online/instalar.html` (la vieja sigue apuntando a la base anterior).
-- El bot de Telegram `ADN_SOFT_BOT` (ADN SOFT SRL) sigue conectado a la base vieja.
+  `https://agenda.grupocapybara.online/instalar.html`. Al abrir la vieja, la pantalla de ingreso muestra ese aviso
+  (`migracion/app_vieja_aviso.sql`; para deshacer, `migracion/public_branding_original.sql`).
+
+## Bot de Telegram
+
+`ADN_SOFT_BOT` (ADN SOFT SRL) pasó a CAPYBARASERVICIOS el 24/12/2026: funciones `telegram-webhook`,
+`telegram-recordatorio` y `telegram-conectar` (código en agenda_operador), tabla `agenda_bots`.
